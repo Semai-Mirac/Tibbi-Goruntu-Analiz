@@ -1,0 +1,121 @@
+{
+ "gorev": "retina",
+ "secilen_mimari": "convnext_tiny",
+ "dogrulama_adaylari": {
+  "effnetv2s": 0.909486931268151,
+  "convnext_tiny": 0.9264618587755825
+ },
+ "secim_olcutu": "qwk",
+ "epoch": 10,
+ "egitim_sondasi": {
+  "logloss": 0.24975557952710944,
+  "bal_acc": 0.8791944916884773,
+  "macro_f1": 0.8685104120720215,
+  "auroc": 0.996355510228568,
+  "qwk": 0.9586960049365654
+ },
+ "dogrulama": {
+  "logloss": 0.47825601167213644,
+  "bal_acc": 0.6974644152502416,
+  "macro_f1": 0.6891295151357071,
+  "auroc": 0.9820023316817253,
+  "qwk": 0.9264618587755825
+ },
+ "triyaj": {
+  "default": {
+   "dusuk_oran": 0.5627376425855514,
+   "yuksek_oran": 0.41825095057034223,
+   "duyarlilik_dusuk_esik": 0.995049504950495,
+   "ozgulluk_dusuk_esik": 0.9104938271604939,
+   "duyarlilik_yuksek_esik": 0.9801980198019802,
+   "ozgulluk_yuksek_esik": 0.9320987654320988,
+   "npv_dusuk": 0.9966216216216216,
+   "ppv_yuksek": 0.9,
+   "auroc": 0.9877154382104877,
+   "auroc_ci": [
+    0.9815,
+    0.9935
+   ],
+   "duyarlilik_dusuk_esik_ci": [
+    0.9853,
+    1.0
+   ],
+   "n": 526,
+   "pozitif": 202,
+   "ece": 0.035298900517604516
+  }
+ },
+ "kalibrasyon": {
+  "default": {
+   "temperature": 1.110631787776174,
+   "low": 0.194181067846463,
+   "high": 0.2876701863664047
+  }
+ },
+ "test": {
+  "logloss": 0.4063398196335626,
+  "bal_acc": 0.7197980295690405,
+  "macro_f1": 0.7108672805223316,
+  "auroc": 0.9877154382104877,
+  "qwk": 0.9143994945530431
+ },
+ "test_ci": {
+  "qwk": [
+   0.8887,
+   0.9403
+  ]
+ },
+ "karisiklik_matrisi": [
+  [
+   273,
+   3,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   31,
+   14,
+   0,
+   1
+  ],
+  [
+   0,
+   11,
+   104,
+   12,
+   7
+  ],
+  [
+   0,
+   0,
+   6,
+   14,
+   5
+  ],
+  [
+   0,
+   4,
+   5,
+   7,
+   27
+  ]
+ ],
+ "sinif_duyarliligi": {
+  "0 - Yok": 0.9891,
+  "1 - Hafif": 0.6458,
+  "2 - Orta": 0.7761,
+  "3 - Ağır": 0.56,
+  "4 - Proliferatif": 0.6279
+ },
+ "alan_disi": {
+  "esik": 0.8579041361808777,
+  "testte_yanlis_ret": 0.0076045627376425855,
+  "yakalama": {}
+ },
+ "onnx_fark": {
+  "logit": 1.2159347534179688e-05,
+  "cam": 4.45246696472168e-05
+ }
+}

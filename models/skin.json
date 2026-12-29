@@ -1,0 +1,12 @@
+{
+ "arch": "convnext_tiny",
+ "prova": false,
+ "calibration": {
+  "default": {
+   "temperature": 1.2168521498500664,
+   "low": 0.09997598544573941,
+   "high": 0.5088234832322752
+  }
+ },
+ "ood_threshold": 0.6007621884346008
+}

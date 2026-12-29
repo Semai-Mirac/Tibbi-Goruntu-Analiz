@@ -1,0 +1,147 @@
+{
+ "ag": "efficientnet_b0.ra_in1k",
+ "onnx_fark": 2.2351741790771484e-07,
+ "esik": {
+  "chest": 0.6424125364422798,
+  "skin": 0.5359786352515221,
+  "retina": 0.7659851849079132
+ },
+ "dogru_modulde_yanlis_ret": {
+  "chest": 0.0,
+  "skin": 0.0033333333333332993,
+  "retina": 0.005703422053231932
+ },
+ "bozulmus_goruntude_yanlis_ret": {
+  "chest": 0.00666666666666671,
+  "skin": 0.008333333333333304,
+  "retina": 0.03612167300380231
+ },
+ "yanlis_modulde_ret": {
+  "chest goruntusu -> skin modulu": 1.0,
+  "chest goruntusu -> retina modulu": 1.0,
+  "skin goruntusu -> chest modulu": 1.0,
+  "skin goruntusu -> retina modulu": 1.0,
+  "retina goruntusu -> chest modulu": 1.0,
+  "retina goruntusu -> skin modulu": 1.0
+ },
+ "ilgisiz_fotograf": {
+  "n": 22,
+  "kabul_edilen": {
+   "chest": [],
+   "skin": [],
+   "retina": []
+  },
+  "benzerlik": {
+   "astronaut": {
+    "chest": 0.34,
+    "skin": 0.174,
+    "retina": 0.186
+   },
+   "coffee": {
+    "chest": 0.106,
+    "skin": 0.136,
+    "retina": 0.108
+   },
+   "chelsea": {
+    "chest": 0.142,
+    "skin": 0.116,
+    "retina": 0.08
+   },
+   "rocket": {
+    "chest": 0.177,
+    "skin": 0.147,
+    "retina": 0.054
+   },
+   "camera": {
+    "chest": 0.165,
+    "skin": 0.127,
+    "retina": 0.11
+   },
+   "page": {
+    "chest": 0.296,
+    "skin": 0.222,
+    "retina": 0.09
+   },
+   "text": {
+    "chest": 0.157,
+    "skin": 0.292,
+    "retina": 0.13
+   },
+   "coins": {
+    "chest": 0.169,
+    "skin": 0.256,
+    "retina": 0.268
+   },
+   "moon": {
+    "chest": 0.253,
+    "skin": 0.471,
+    "retina": 0.339
+   },
+   "brick": {
+    "chest": 0.177,
+    "skin": 0.23,
+    "retina": 0.169
+   },
+   "grass": {
+    "chest": 0.13,
+    "skin": 0.146,
+    "retina": 0.046
+   },
+   "gravel": {
+    "chest": 0.099,
+    "skin": 0.205,
+    "retina": 0.087
+   },
+   "clock": {
+    "chest": 0.298,
+    "skin": 0.297,
+    "retina": 0.286
+   },
+   "immunohistochemistry": {
+    "chest": 0.319,
+    "skin": 0.324,
+    "retina": 0.254
+   },
+   "hubble_deep_field": {
+    "chest": 0.249,
+    "skin": 0.321,
+    "retina": 0.311
+   },
+   "logo": {
+    "chest": 0.216,
+    "skin": 0.357,
+    "retina": 0.546
+   },
+   "colorwheel": {
+    "chest": 0.128,
+    "skin": 0.226,
+    "retina": 0.324
+   },
+   "horse": {
+    "chest": 0.164,
+    "skin": 0.138,
+    "retina": 0.116
+   },
+   "gurultu": {
+    "chest": 0.025,
+    "skin": 0.258,
+    "retina": 0.044
+   },
+   "siyah": {
+    "chest": 0.164,
+    "skin": 0.294,
+    "retina": 0.148
+   },
+   "beyaz": {
+    "chest": 0.071,
+    "skin": 0.272,
+    "retina": 0.021
+   },
+   "gri": {
+    "chest": 0.028,
+    "skin": 0.248,
+    "retina": -0.008
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "toplam": 32540,
+ "bozuk": {},
+ "kopya_esigi_bit": 6,
+ "benzer_cift": 35,
+ "farkli_gruplar_arasi_cift": 1,
+ "celiskili_etiketli_kopya": 0,
+ "birebir_fazla_kopya": 33,
+ "kullanilan": 32507,
+ "en_buyuk_grup": 65,
+ "dagilim": {
+  "kermany/0": {
+   "train": 1129,
+   "val": 228,
+   "test": 222
+  },
+  "kermany/1": {
+   "train": 2886,
+   "test": 682,
+   "val": 677
+  },
+  "rsna/0": {
+   "train": 14217,
+   "val": 3241,
+   "test": 3213
+  },
+  "rsna/1": {
+   "train": 4051,
+   "val": 1002,
+   "test": 959
+  }
+ }
+}

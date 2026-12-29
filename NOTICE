@@ -1,0 +1,44 @@
+Tıbbi Görüntü Triyajı (Medical Image Triage)
+Copyright 2026 Semai-Mirac
+
+1. YAZILIM KAYNAK KODU LİSANSI (SOURCE CODE LICENSE)
+Bu depodaki özgün yazılım kaynak kodu Apache License, Version 2.0 ("Apache-2.0")
+altında lisanslanmıştır (bkz. LICENSE dosyası).
+
+2. MODEL AĞIRLIKLARI VE VERİ SETİ KISITLAMALARI (NON-COMMERCIAL RESTRICTION)
+Apache-2.0 lisansı YALNIZCA yazılım kaynak kodunu kapsar; eğitimde kullanılan
+tıbbi veri setlerini ve bu veri setleriyle eğitilmiş model ağırlıklarını
+(models/*.onnx, models/*.npz) KAPSAMAZ.
+
+Depoda hiçbir hasta görüntüsü yer almaz. Harici olarak (ör. GitHub Releases ile)
+paylaşılan eğitilmiş model ağırlıkları, eğitildikleri veri setlerinin lisans
+koşullarına tabidir ve TİCARİ AMAÇLA KULLANILAMAZ:
+  - Cilt lezyonu modeli (skin.onnx): HAM10000 veri setiyle eğitilmiştir ve
+    Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+    (CC BY-NC-SA 4.0) koşullarına tabidir.
+  - Göğüs röntgeni modeli (chest.onnx) ve triyaj/rsna_hasta.npz eşleme tablosu:
+    Kermany et al. (CC BY 4.0) ve RSNA Pneumonia Detection Challenge / NIH
+    ChestX-ray14 (ticari olmayan akademik araştırma ve eğitim kuralları)
+    kapsamındadır.
+  - Göz dibi modeli (retina.onnx): APTOS 2019 Blindness Detection yarışma
+    kuralları uyarınca yalnızca ticari olmayan araştırma ve eğitim amaçlıdır.
+
+Ayrıntılı atıflar ve üçüncü taraf bileşen lisansları için THIRD_PARTY_LICENSES.md
+dosyasına bakınız.
+
+3. TIBBİ SORUMLULUK REDDİ (MEDICAL DISCLAIMER)
+Bu yazılım ve beraberindeki modeller klinik tanı veya tıbbi cihaz niteliği
+taşımaz (TİTCK, CE veya FDA onayı yoktur). Yalnızca eğitim, akademik araştırma
+ve teknik ön eleme gösterimi amacıyla geliştirilmiştir. Üretilen sonuçlar kesinlikle
+bir hekim muayenesinin, radyolojik veya dermatolojik uzman değerlendirmesinin
+yerini tutmaz ve klinik karar süreçlerinde kullanılamaz.
+
+---
+ENGLISH SUMMARY:
+Original source code in this repository is licensed under the Apache License 2.0.
+Trained model weights (if distributed separately) are derived from non-commercial
+academic datasets (including HAM10000 under CC BY-NC-SA 4.0, RSNA Pneumonia
+Detection Challenge, APTOS 2019, and Kermany et al. under CC BY 4.0) and are
+strictly restricted to NON-COMMERCIAL educational and research use.
+NOT A MEDICAL DEVICE: For educational and research demonstration purposes only;
+not approved for clinical diagnosis or patient care.

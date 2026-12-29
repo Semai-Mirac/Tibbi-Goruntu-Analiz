@@ -1,0 +1,137 @@
+{
+ "gorev": "chest",
+ "secilen_mimari": "effnetv2s",
+ "dogrulama_adaylari": {
+  "effnetv2s": 0.9240289305000497,
+  "convnext_tiny": 0.9233198019413572
+ },
+ "secim_olcutu": "auroc",
+ "epoch": 5,
+ "egitim_sondasi": {
+  "logloss": 0.3199646318077441,
+  "bal_acc": 0.8660022836770644,
+  "macro_f1": 0.8415285994062346,
+  "auroc_kermany": 0.9999746044645351,
+  "auroc_rsna": 0.910542641851053,
+  "auroc": 0.9552586231577941
+ },
+ "dogrulama": {
+  "logloss": 0.42068360030737806,
+  "bal_acc": 0.8157019434106322,
+  "macro_f1": 0.7907927366274219,
+  "auroc_kermany": 0.9939458135738165,
+  "auroc_rsna": 0.8541120474262829,
+  "auroc": 0.9240289305000497
+ },
+ "triyaj": {
+  "child": {
+   "dusuk_oran": 0.2157079646017699,
+   "yuksek_oran": 0.7223451327433629,
+   "duyarlilik_dusuk_esik": 0.9941348973607038,
+   "ozgulluk_dusuk_esik": 0.8603603603603603,
+   "duyarlilik_yuksek_esik": 0.9560117302052786,
+   "ozgulluk_yuksek_esik": 0.9954954954954955,
+   "npv_dusuk": 0.9794871794871794,
+   "ppv_yuksek": 0.998468606431853,
+   "auroc": 0.9961691897175768,
+   "auroc_ci": [
+    0.9922,
+    0.9988
+   ],
+   "duyarlilik_dusuk_esik_ci": [
+    0.9879,
+    0.9986
+   ],
+   "n": 904,
+   "pozitif": 682,
+   "ece": 0.0073740575957087495
+  },
+  "adult": {
+   "dusuk_oran": 0.44079578139980824,
+   "yuksek_oran": 0.16323106423777564,
+   "duyarlilik_dusuk_esik": 0.9280500521376434,
+   "ozgulluk_dusuk_esik": 0.5508870214752568,
+   "duyarlilik_yuksek_esik": 0.4796663190823775,
+   "ozgulluk_yuksek_esik": 0.9312169312169312,
+   "npv_dusuk": 0.9624796084828712,
+   "ppv_yuksek": 0.6754772393538914,
+   "auroc": 0.8571436684974071,
+   "auroc_ci": [
+    0.8394,
+    0.8739
+   ],
+   "duyarlilik_dusuk_esik_ci": [
+    0.9077,
+    0.9457
+   ],
+   "n": 4172,
+   "pozitif": 959,
+   "ece": 0.009094589965798322
+  }
+ },
+ "kalibrasyon": {
+  "child": {
+   "platt": [
+    1.0528409808830268,
+    1.862461533525608
+   ],
+   "low": 0.10749988257884979,
+   "high": 0.9365031719207764
+  },
+  "adult": {
+   "platt": [
+    0.702715814924542,
+    -1.1051136661362944
+   ],
+   "low": 0.09870605915784836,
+   "high": 0.45736342668533325
+  }
+ },
+ "test": {
+  "logloss": 0.3218711331361409,
+  "bal_acc": 0.8038215594389404,
+  "macro_f1": 0.8216304321383101,
+  "auroc_kermany": 0.9961691897175768,
+  "auroc_rsna": 0.8571436684974071,
+  "auroc": 0.9266564291074919
+ },
+ "test_ci": {
+  "auroc": [
+   0.9181,
+   0.935
+  ]
+ },
+ "karisiklik_matrisi": [
+  [
+   3249,
+   186
+  ],
+  [
+   555,
+   1086
+  ]
+ ],
+ "sinif_duyarliligi": {
+  "Pnömoni bulgusu yok": 0.9459,
+  "Pnömoni bulgusu": 0.6618
+ },
+ "denetim": {
+  "auroc_tam_kermany": 0.9961493751816333,
+  "auroc_tam_rsna": 0.8570266711713072,
+  "auroc_merkez_kapali_kermany": 0.7881165623101106,
+  "auroc_merkez_kapali_rsna": 0.6359914606556328,
+  "auroc_rsna_AP": 0.8176254768931759,
+  "auroc_rsna_PA": 0.8661731321919416,
+  "gradcam_isaret_oyunu": 0.5776850886339937,
+  "gradcam_rastgele_beklenti": 0.11868492977711158
+ },
+ "alan_disi": {
+  "esik": 0.6935985684394836,
+  "testte_yanlis_ret": 0.00512214342001576,
+  "yakalama": {}
+ },
+ "onnx_fark": {
+  "logit": 1.7642974853515625e-05,
+  "cam": 8.130073547363281e-05
+ }
+}

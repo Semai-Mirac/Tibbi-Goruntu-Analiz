@@ -1,0 +1,48 @@
+{
+ "toplam": 10015,
+ "bozuk": {},
+ "kopya_esigi_bit": 6,
+ "benzer_cift": 5,
+ "farkli_gruplar_arasi_cift": 0,
+ "celiskili_etiketli_kopya": 0,
+ "birebir_fazla_kopya": 2,
+ "kullanilan": 10013,
+ "en_buyuk_grup": 6,
+ "dagilim": {
+  "ham10000/0": {
+   "train": 239,
+   "test": 44,
+   "val": 44
+  },
+  "ham10000/1": {
+   "train": 357,
+   "val": 86,
+   "test": 71
+  },
+  "ham10000/2": {
+   "train": 732,
+   "val": 195,
+   "test": 172
+  },
+  "ham10000/3": {
+   "train": 76,
+   "val": 24,
+   "test": 15
+  },
+  "ham10000/4": {
+   "train": 762,
+   "val": 179,
+   "test": 172
+  },
+  "ham10000/5": {
+   "train": 4731,
+   "val": 1001,
+   "test": 971
+  },
+  "ham10000/6": {
+   "train": 107,
+   "test": 22,
+   "val": 13
+  }
+ }
+}

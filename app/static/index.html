@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tıbbi görüntü triyajı</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<p class="notice" role="note"><strong>Tanı aracı değildir.</strong> Yalnızca eğitim ve ön eleme amaçlıdır; hekim değerlendirmesinin yerini tutmaz.</p>
+<header>
+  <h1>Tıbbi görüntü triyajı</h1>
+  <p>Görüntüyü yükleyin; model risk sınıfını ve kararında etkili olan bölgeleri göstersin.</p>
+</header>
+<p class="prova" id="prova" role="alert" hidden><strong>Prova modeli yüklü.</strong> Bu model eğitilmedi; gösterdiği sonuçların hiçbir anlamı yok.</p>
+<main>
+  <section class="lightbox" aria-label="Görüntü">
+    <label class="film" id="film">
+      <input type="file" id="file" accept="image/jpeg,image/png,.dcm,application/dicom">
+      <span class="empty" id="empty"><b>Görüntü seçin</b>veya buraya sürükleyin. JPEG, PNG ya da DICOM; en fazla 20 MB.</span>
+      <img id="image" alt="Yüklenen görüntü" hidden>
+      <img id="cam" alt="" hidden>
+    </label>
+    <div class="blend" id="blend" hidden>
+      <label for="opacity">Isı haritası</label>
+      <input type="range" id="opacity" min="0" max="100" value="60">
+      <output id="opacityOut">%60</output>
+    </div>
+  </section>
+  <section class="panel">
+    <form id="form">
+      <fieldset>
+        <legend>Görüntü türü</legend>
+        <label><input type="radio" name="task" value="chest" checked><span>Göğüs röntgeni</span></label>
+        <label><input type="radio" name="task" value="skin"><span>Cilt lezyonu</span></label>
+        <label><input type="radio" name="task" value="retina"><span>Göz dibi</span></label>
+      </fieldset>
+      <fieldset id="groups">
+        <legend>Hasta grubu</legend>
+        <label><input type="radio" name="group" value="adult"><span>Yetişkin</span></label>
+        <label><input type="radio" name="group" value="child"><span>Çocuk (1-5 yaş)</span></label>
+      </fieldset>
+      <p class="hint" id="hint"></p>
+      <button type="submit" id="go">Görüntüyü değerlendir</button>
+    </form>
+    <p class="error" id="error" role="alert" hidden></p>
+    <article id="result" aria-live="polite" hidden>
+      <h2 id="title" tabindex="-1"></h2>
+      <p id="advice"></p>
+      <div id="scaleBox">
+        <p class="risk"><span id="riskName"></span><b id="riskValue"></b></p>
+        <div class="scale" id="scale"><i class="low"></i><i class="mid"></i><i class="high"></i><u id="marker"></u></div>
+        <p class="legend"><span>Düşük</span><span>Belirsiz</span><span>Yüksek</span></p>
+      </div>
+      <details id="classBox"><summary>Sınıf olasılıkları</summary><ul id="classes"></ul></details>
+      <details id="howBox"><summary>Bu sonuç nasıl okunmalı?</summary>
+        <p>Isı haritası, risk puanını artıran bölgeleri gösterir. Hastalığın yerini kanıtlamaz. Renkler her görüntüde kendi içinde ölçeklenir; düşük riskli görüntüde de parlak bölge görünebilir.</p>
+        <p>Yüzde, modelin eğitildiği veri setindeki hasta dağılımına göre ayarlanmıştır; kişisel hastalık olasılığınız değildir.</p>
+        <p id="perf"></p>
+      </details>
+    </article>
+  </section>
+</main>
+<footer>Görüntüler yalnızca değerlendirme süresince tutulur, saklanmaz. Model, eğitildiği veri setlerinin dışındaki cihaz ve hasta gruplarında daha kötü sonuç verebilir.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

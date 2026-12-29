@@ -1,0 +1,38 @@
+{
+ "toplam": 3662,
+ "bozuk": {},
+ "kopya_esigi_bit": 6,
+ "benzer_cift": 148,
+ "farkli_gruplar_arasi_cift": 148,
+ "celiskili_etiketli_kopya": 62,
+ "birebir_fazla_kopya": 96,
+ "kullanilan": 3504,
+ "en_buyuk_grup": 3,
+ "dagilim": {
+  "aptos/0": {
+   "train": 1272,
+   "test": 276,
+   "val": 248
+  },
+  "aptos/1": {
+   "train": 246,
+   "test": 48,
+   "val": 44
+  },
+  "aptos/2": {
+   "train": 622,
+   "val": 166,
+   "test": 134
+  },
+  "aptos/3": {
+   "train": 123,
+   "val": 29,
+   "test": 25
+  },
+  "aptos/4": {
+   "train": 188,
+   "test": 43,
+   "val": 40
+  }
+ }
+}

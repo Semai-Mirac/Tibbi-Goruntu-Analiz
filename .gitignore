@@ -1,0 +1,45 @@
+# Python onbellek ve sanal ortamlar
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Buyuk model agirliklari ve referans vektorler (GitHub Releases uzerinden paylasilir)
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*_ref.npy
+models/*.npz
+
+# Tibbi goruntuler ve yerel veri dizinleri (lisans ve hasta gizliligi geregi depoya girmez)
+*.dcm
+*.dicom
+data/
+raw/
+processed/
+runs/
+samples/
+tibbi-triyaj-data/
+
+# Gizli anahtarlar, kimlik bilgileri ve ortam degiskenleri
+.env
+.env.*
+kaggle.json
+*credentials*.json
+*secret*
+access_token
+*.pem
+*.key
+
+# Yerel IDE / arac ayarlari (kisisel dosya yollari icerebilir)
+.claude/
+.vscode/
+.idea/
+
+# Isletim sistemi izleri
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini

@@ -1,0 +1,16 @@
+# Uygulama (yerelde GPU ve PyTorch gerekmez)
+fastapi==0.168.5
+uvicorn==0.58.0
+python-multipart==0.0.37
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+pydicom==3.0.2
+# Test ve Kaggle'a gonderme
+pytest==9.2.0
+httpx==0.29.0
+httpx2==2.18.2
+pandas==3.1.2
+kaggle==2.2.6
